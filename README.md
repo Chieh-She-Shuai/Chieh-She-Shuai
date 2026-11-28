@@ -47,6 +47,8 @@ chieh@sec-lab:~$ uptime
 
 ```bash
 chieh@sec-lab:~$ git log --author="Chieh-She-Shuai" --oneline --all-repos
+9551aa9 (projectdiscovery/nuclei-templates) Add SnappyMail panel detection template
+223bab0 (projectdiscovery/nuclei-templates) Add Ghostfolio panel detection template
 f19c006 (sherlock-project/sherlock) Add crates.io
 b0c46c7 (sherlock-project/sherlock) Add YesWeHack
 2d74ecd (ChrisTitusTech/linutil) Add rkhunter rootkit scan to Security tab
@@ -58,6 +60,8 @@ cbd0451 (ChrisTitusTech/winutil) Add ImHex to applications.json
   <a href="https://github.com/ChrisTitusTech/linutil/pull/1396"><img src="https://img.shields.io/github/pulls/detail/state/ChrisTitusTech/linutil/1396?style=for-the-badge&logo=github&logoColor=39FF14&label=linutil%20%231396&labelColor=0d1117" alt="linutil PR #1396" /></a>
   <a href="https://github.com/sherlock-project/sherlock/pull/3195"><img src="https://img.shields.io/github/pulls/detail/state/sherlock-project/sherlock/3195?style=for-the-badge&logo=github&logoColor=39FF14&label=sherlock%20%233195&labelColor=0d1117" alt="sherlock PR #3195" /></a>
   <a href="https://github.com/sherlock-project/sherlock/pull/3217"><img src="https://img.shields.io/github/pulls/detail/state/sherlock-project/sherlock/3217?style=for-the-badge&logo=github&logoColor=39FF14&label=sherlock%20%233217&labelColor=0d1117" alt="sherlock PR #3217" /></a>
+  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18142"><img src="https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18142?style=for-the-badge&logo=github&logoColor=39FF14&label=nuclei%20%2318142&labelColor=0d1117" alt="nuclei-templates PR #18142" /></a>
+  <a href="https://github.com/projectdiscovery/nuclei-templates/pull/18143"><img src="https://img.shields.io/github/pulls/detail/state/projectdiscovery/nuclei-templates/18143?style=for-the-badge&logo=github&logoColor=39FF14&label=nuclei%20%2318143&labelColor=0d1117" alt="nuclei-templates PR #18143" /></a>
 </p>
 
 ### `> cat contact.txt`
