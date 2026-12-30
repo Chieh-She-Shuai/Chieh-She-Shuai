@@ -44,6 +44,26 @@ chieh@sec-lab:~$ uptime
   <img src="https://img.shields.io/badge/Hack_The_Box-0d1117?style=for-the-badge&logo=hackthebox&logoColor=39FF14" />
 </p>
 
+### `> ls ./projects`
+
+<p align="left">
+  <a href="https://github.com/Chieh-She-Shuai/Muhur">
+    <img src="https://img.shields.io/badge/M%C3%BCh%C3%BCr-0d1117?style=for-the-badge&logo=rust&logoColor=39FF14" alt="Mühür" />
+  </a>
+  <a href="https://github.com/Chieh-She-Shuai/Muhur/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Chieh-She-Shuai/Muhur?style=for-the-badge&logo=github&logoColor=39FF14&label=release&labelColor=0d1117&color=0d1117" alt="Mühür latest release" />
+  </a>
+</p>
+
+```bash
+chieh@sec-lab:~$ cat projects/muhur.txt
+> Mühür — encrypt files, folders and messages on Windows, macOS and Linux.
+> Open age format, post-quantum keys (ML-KEM-768). Desktop app + CLI.
+> Written in Rust. Interface in English and Turkish.
+> repo:    github.com/Chieh-She-Shuai/Muhur
+> release: github.com/Chieh-She-Shuai/Muhur/releases/latest
+```
+
 ### `> git log --contributions`
 
 ```bash
