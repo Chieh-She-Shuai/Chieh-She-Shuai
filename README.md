@@ -1,5 +1,6 @@
 <img src="./assets/name.svg" alt="Chieh-She-Shuai" width="430">
-'''bash 
+#bash
+'''
 **Cybersecurity Researcher** // Polymath<br/>
 <i>The brain is the most powerful weapon.</i>
 
