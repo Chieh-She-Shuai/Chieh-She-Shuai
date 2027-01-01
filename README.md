@@ -1,6 +1,5 @@
 <img src="./assets/name.svg" alt="Chieh-She-Shuai" width="430">
-#bash
-'''
+
 **Cybersecurity Researcher** // Polymath<br/>
 <i>The brain is the most powerful weapon.</i>
 
@@ -10,7 +9,7 @@ I hunt vulnerabilities, take binaries apart, and chase ideas across math, lingui
 Vulnerability research, reverse engineering, cryptography, malware analysis, mathematics, OSINT<br/>
 
 Currently: learning something new, as always
-'''
+
 <samp>
   <a href="https://github.com/Chieh-She-Shuai/Chieh-She-Shuai/blob/main/pages/arsenal.md">arsenal</a> .
   <a href="https://github.com/Chieh-She-Shuai/Chieh-She-Shuai/blob/main/pages/projects.md">projects</a> .
