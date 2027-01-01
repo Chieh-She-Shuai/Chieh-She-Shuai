@@ -8,7 +8,7 @@ I hunt vulnerabilities, take binaries apart, and chase ideas across math, lingui
 
 **Focus areas:** vulnerability research, reverse engineering, cryptography, malware analysis, mathematics, OSINT<br/>
 
-Currently: learning something new, as always
+**Currently:** learning something new, as always
 
 <samp>
   <a href="https://github.com/Chieh-She-Shuai/Chieh-She-Shuai/blob/main/pages/arsenal.md">arsenal</a> .
