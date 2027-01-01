@@ -6,7 +6,7 @@
 Curious about how systems fail — and why.<br/>
 I hunt vulnerabilities, take binaries apart, and chase ideas across math, linguistics, and whatever rabbit hole is next.
 
-Vulnerability research, reverse engineering, cryptography, malware analysis, mathematics, OSINT<br/>
+**Focus areas:** vulnerability research, reverse engineering, cryptography, malware analysis, mathematics, OSINT<br/>
 
 Currently: learning something new, as always
 
