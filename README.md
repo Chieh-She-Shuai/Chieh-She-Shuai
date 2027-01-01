@@ -1,6 +1,7 @@
 <img src="./assets/name.svg" alt="Chieh-She-Shuai" width="430">
 
 **Cybersecurity Researcher** // Polymath<br/>
+
 <img src="./assets/brain.gif" alt="" height="28" align="absmiddle"> <i>The brain is the most powerful weapon.</i>
 
 Curious about how systems fail — and why.<br/>
