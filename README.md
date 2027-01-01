@@ -1,4 +1,4 @@
-<img src="./assets/terminal.svg" width="70%" alt="$ whoami: Chieh-She-Shuai, Cybersecurity Researcher // Polymath. The brain is the most powerful weapon. $ cat about.txt: Curious about how systems fail — and why. I hunt vulnerabilities, take binaries apart, and chase ideas across math, linguistics, and whatever rabbit hole is next. $ cat interests.txt: vulnerability research, reverse engineering, cryptography, malware analysis, mathematics, OSINT. $ uptime: currently learning something new, as always." />
+<img src="./assets/terminal.svg" width="90%" alt="$ whoami: Chieh-She-Shuai, Cybersecurity Researcher // Polymath. The brain is the most powerful weapon. $ cat about.txt: Curious about how systems fail — and why. I hunt vulnerabilities, take binaries apart, and chase ideas across math, linguistics, and whatever rabbit hole is next. $ cat interests.txt: vulnerability research, reverse engineering, cryptography, malware analysis, mathematics, OSINT. $ uptime: currently learning something new, as always." />
 
 ### `> ls ./arsenal`
 
