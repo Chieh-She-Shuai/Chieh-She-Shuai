@@ -1,9 +1,4 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
-    <img src="./assets/name-light.svg" alt="Chieh-She-Shuai" width="428">
-  </picture>
-</p>
+<img src="./assets/name.svg" alt="Chieh-She-Shuai" width="430">
 
 **Cybersecurity Researcher** // Polymath<br/>
 <i>The brain is the most powerful weapon.</i>
