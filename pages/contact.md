@@ -3,6 +3,8 @@
   <a href="https://github.com/Chieh-She-Shuai/Chieh-She-Shuai/blob/main/pages/arsenal.md">arsenal</a> .
   <a href="https://github.com/Chieh-She-Shuai/Chieh-She-Shuai/blob/main/pages/projects.md">projects</a> .
   <a href="https://github.com/Chieh-She-Shuai/Chieh-She-Shuai/blob/main/pages/contributions.md">contributions</a> .
+  <a href="https://github.com/Chieh-She-Shuai/Chieh-She-Shuai/blob/main/pages/metaphor.md">metaphor</a> .
+  <a href="https://github.com/Chieh-She-Shuai/Chieh-She-Shuai/blob/main/pages/gallery.md">gallery</a> .
   <b>contact</b>
 </samp>
 
