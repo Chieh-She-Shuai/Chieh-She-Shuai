@@ -1,6 +1,18 @@
 <p>
-  <img src="./assets/terminal.svg" width="100%" alt="$ whoami: Chieh-She-Shuai, Cybersecurity Researcher // Polymath. The brain is the most powerful weapon. $ cat about.txt: Curious about how systems fail — and why. I hunt vulnerabilities, take binaries apart, and chase ideas across math, linguistics, and whatever rabbit hole is next. $ cat interests.txt: vulnerability research, reverse engineering, cryptography, malware analysis, mathematics, OSINT. $ uptime: currently learning something new, as always." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
+    <img src="./assets/name-light.svg" alt="Chieh-She-Shuai" width="428">
+  </picture>
 </p>
+
+**Cybersecurity Researcher** // Polymath<br/>
+<i>The brain is the most powerful weapon.</i>
+
+Curious about how systems fail — and why.<br/>
+I hunt vulnerabilities, take binaries apart, and chase ideas across math, linguistics, and whatever rabbit hole is next.
+
+Vulnerability research, reverse engineering, cryptography, malware analysis, mathematics, OSINT<br/>
+Currently: learning something new, as always
 
 <samp>
   <a href="https://github.com/Chieh-She-Shuai/Chieh-She-Shuai/blob/main/pages/arsenal.md">arsenal</a> .
