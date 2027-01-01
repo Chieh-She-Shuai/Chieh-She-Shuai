@@ -10,7 +10,7 @@
 
 ### `> cat metaphor.txt`
 
-<img src="https://github.com/Chieh-She-Shuai.png?size=400" alt="My profile picture: a cross-section of a head with an instrument entering through the eye socket" width="240">
+<img src="../assets/gallery/lobotomy.jpg" alt="My profile picture: a cross-section of a head with an instrument entering through the eye socket" width="300">
 
 My profile picture shows a lobotomy: an instrument goes in through the eye socket and reaches the brain.
 
