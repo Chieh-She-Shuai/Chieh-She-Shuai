@@ -10,9 +10,6 @@
 
 ### `> cat contact.txt`
 
-<a href="mailto:chieh-she-shuai.9quy2@mailer.me"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=protonmail&logoColor=8B7CFF" alt="Email" /></a>
+<a href="mailto:chieh-she-shuai.9quy2@mailer.me">
+<img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=protonmail&logoColor=8B7CFF" alt="Email" /></a>
 
-```bash
-chieh@sec-lab:~$ exit
-> connection closed. stay curious.
-```
